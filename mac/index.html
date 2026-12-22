@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Dualo for Mac</title>
+  <meta name="description" content="Download Dualo for Mac (macOS 14+) — signed and notarized companion app for Dualo on iPhone and iPad.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../"><span class="brand-mark">D</span>Dualo</a>
+      <nav>
+        <a href="../">Home</a>
+        <a class="active" href="./">Mac App</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">macOS 14.0+ &bull; Universal (Apple Silicon &amp; Intel)</div>
+        <h1>Download Dualo for Mac</h1>
+        <p class="lead">Install the free Mac companion app so Dualo on your iPhone or iPad can stream your Mac display, audio, keyboard, and trackpad at up to 6K and 120 fps.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/Chariio/dualo-app/releases/download/v1.0-mac-build14/Dualo-for-Mac-1.0-build14.dmg">Download Dualo-for-Mac-1.0-build14.dmg</a>
+        </div>
+        <p class="meta-note"><span>Developer ID Signed &amp; Notarized by Apple</span> &bull; ~4.2 MB &bull; macOS 14 Sonoma or later</p>
+
+        <div class="copy-box">
+          <span>Opening on iPhone or iPad? Copy this link to your Mac:</span>
+          <code id="page-url">https://chariio.github.io/dualo-app/mac/</code>
+          <button class="btn btn-secondary" style="padding:8px 14px;font-size:0.86rem;" id="copy-btn" type="button">Copy Link</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Installation &amp; Permissions</h2>
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Install</h3>
+            <p>Open <strong>Dualo-for-Mac-1.0-build14.dmg</strong> and drag <strong>Dualo for Mac</strong> to your <strong>Applications</strong> folder.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Grant Permissions</h3>
+            <p>When prompted, allow <strong>Screen Recording</strong> (to stream your display) and <strong>Accessibility</strong> (for remote mouse &amp; keyboard control) in System Settings.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Pair with QR Code</h3>
+            <p>Click the Dualo icon in your Mac menu bar to display the QR code, then scan it in <strong>Dualo</strong> on your iPhone or iPad.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Charlie Rodriguez Garcia &bull; Dualo</div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById('copy-btn');
+    const url = 'https://chariio.github.io/dualo-app/mac/';
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(url);
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy Link', 2000);
+      } catch {
+        const range = document.createRange();
+        range.selectNode(document.getElementById('page-url'));
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        document.execCommand('copy');
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy Link', 2000);
+      }
+    });
+  <\/script>
+</body>
+</html>
